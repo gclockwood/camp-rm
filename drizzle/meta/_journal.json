@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1769837264804,
+      "tag": "0000_medical_tyger_tiger",
+      "breakpoints": true
+    }
+  ]
+}
